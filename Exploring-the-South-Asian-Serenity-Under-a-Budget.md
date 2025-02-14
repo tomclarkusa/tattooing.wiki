@@ -18,4 +18,4 @@
 <li><strong>Figure Out the Best Route to Communicate </strong></li>
 </ol>
 <p>The next thing that a person needs to do is to plan for transport communication. One can arrange for a vehicle in that place and that will help the person to get to places for visiting the famous areas.</p>
-<p>Controlling these two important aspects can help a person fix the issues related to budget traveling, and through that, one can maintain the trip details.</p>## ## 
+<p>Controlling these two important aspects can help a person fix the issues related to budget traveling, and through that, one can maintain the trip details.</p>
